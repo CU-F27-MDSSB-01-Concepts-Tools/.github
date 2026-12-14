@@ -1,4 +1,4 @@
-## 👋 Data Science Concepts/Tools 2026 @ Constructor University Master "Data Science for Society and Business"
+## 👋 Data Science Concepts/Tools 2027 @ Constructor University Master "Data Science for Society and Business"
 
 🙋‍♀️
 This *GitHub organization* is the practice area for the modules **Data Science Concepts** and **Data Science Tools**.   
@@ -9,9 +9,9 @@ This *GitHub organization* is the practice area for the modules **Data Science C
 
 
 Also the course Website is hosted here. Quick Links:   
-[**Schedule**](https://cu-f26-mdssb-01-concepts-tools.github.io/Website/schedule.html) with weekly material update.   
-[**Syllabus**](https://cu-f26-mdssb-01-concepts-tools.github.io/Website/) with course description and policies.    
-[**Checklist Technical Setup**](https://cu-f26-mdssb-01-concepts-tools.github.io/Website/setup.html) with all you need to really get started (also with Homework Projects).   
+[**Schedule**](https://cu-f27-mdssb-01-concepts-tools.github.io/Website/schedule.html) with weekly material update.   
+[**Syllabus**](https://cu-f27-mdssb-01-concepts-tools.github.io/Website/) with course description and policies.    
+[**Checklist Technical Setup**](https://cu-f27-mdssb-01-concepts-tools.github.io/Website/setup.html) with all you need to really get started (also with Homework Projects).   
 
 ⏩ **All students must become members of this GitHub organization!** How? 👇
 
